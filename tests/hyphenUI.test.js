@@ -41,5 +41,5 @@ test('Login HyphenX', async ({ page }) => {
   //await page.getByRole('link',{name:'//*[@id="navbarNav"]/ul/li[2]/a'} ).click();
 
   // Assert
-  await expect(page.getByRole('heading', { name: 'Installations' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Installation' })).toBeVisible();
 });
