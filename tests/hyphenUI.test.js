@@ -20,20 +20,16 @@ test('Login Hyphen FACS', async ({ page }) => {
   //await page.getByRole('link',{name:'//*[@id="navbarNav"]/ul/li[2]/a'} ).click();
 
   // Assert
-  await expect(page).toHaveTitle(/Hyphen FACS/);
+  await expect(page).toHaveTitle(/Hyphen FACS/);//Welcome to Hyphen
   //await expect(page.getByRole('heading', { name: 'Hyphen FACS' })).toBeVisible();
 });
 
 test('Login Hyphen Current Portal', async ({ page }) => {
   await page.goto('https://hyphen.co.za/auth/login');
 
-  // Click the get started link.
-  //await page.getByRole('link', { name: 'Get started' }).click();
-
-  //await page.getByRole('link',{name:'//*[@id="navbarNav"]/ul/li[2]/a'} ).click();
-
   // Assert
-  await expect(page.getByRole('heading', { name: 'Installation' })).toBeVisible();
+  await expect(page).toHaveTitle(/Welcome to Hyphen/);
+  //await expect(page.getByRole('heading', { name: 'Installation' })).toBeVisible();
 });
 
 test('Login HyphenX', async ({ page }) => {
